@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Grand Quiz des Sorciers</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ciel" aria-hidden="true"></div>
+  <div class="ciel ciel--loin" aria-hidden="true"></div>
+
+  <main class="app">
+
+    <!-- ===================== ÉCRAN D'ACCUEIL ===================== -->
+    <section id="ecran-accueil" class="ecran ecran--actif" aria-labelledby="titre-accueil">
+      <header class="entete">
+        <div class="blason" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="64" height="64">
+            <path d="M32 4 L54 12 V30 C54 44 44 54 32 60 C20 54 10 44 10 30 V12 Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M22 42 L40 20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="41" cy="19" r="2.5" fill="currentColor"/>
+            <path d="M24 22 l1.5 3 3 1.5 -3 1.5 -1.5 3 -1.5 -3 -3 -1.5 3 -1.5z M42 36 l1 2 2 1 -2 1 -1 2 -1 -2 -2 -1 2 -1z" fill="currentColor"/>
+          </svg>
+        </div>
+        <h1 id="titre-accueil">Le Grand Quiz des Sorciers</h1>
+        <p class="sous-titre">Huit films, quatre niveaux… Saurez-vous prouver votre savoir magique ?</p>
+      </header>
+
+      <div class="parchemin">
+        <!-- Choix des films -->
+        <fieldset class="bloc">
+          <legend class="bloc__titre"><span class="num">I</span> Choisissez vos films</legend>
+          <div class="actions-films">
+            <button type="button" class="lien" id="btn-tous">Tout sélectionner</button>
+            <span aria-hidden="true">·</span>
+            <button type="button" class="lien" id="btn-aucun">Tout désélectionner</button>
+          </div>
+          <div id="grille-films" class="grille-films"></div>
+        </fieldset>
+
+        <!-- Mélange -->
+        <div class="bloc bloc--ligne">
+          <div>
+            <p class="bloc__titre"><span class="num">II</span> Mélanger les films</p>
+            <p class="aide" id="aide-melange"></p>
+          </div>
+          <label class="interrupteur">
+            <input type="checkbox" id="opt-melange" role="switch" aria-describedby="aide-melange">
+            <span class="interrupteur__piste" aria-hidden="true"><span class="interrupteur__bouton"></span></span>
+            <span class="sr-only">Mélanger les films</span>
+          </label>
+        </div>
+
+        <!-- Difficulté -->
+        <fieldset class="bloc">
+          <legend class="bloc__titre"><span class="num">III</span> Difficulté</legend>
+          <div id="grille-niveaux" class="grille-niveaux"></div>
+        </fieldset>
+
+        <!-- Nombre de questions -->
+        <fieldset class="bloc">
+          <legend class="bloc__titre"><span class="num">IV</span> Nombre de questions</legend>
+          <div class="segment" id="choix-nombre">
+            <label><input type="radio" name="nombre" value="10" checked><span>10</span></label>
+            <label><input type="radio" name="nombre" value="20"><span>20</span></label>
+            <label><input type="radio" name="nombre" value="30"><span>30</span></label>
+          </div>
+          <p class="avertissement" id="avertissement" role="status" aria-live="polite"></p>
+        </fieldset>
+
+        <button type="button" class="bouton bouton--principal" id="btn-commencer">
+          <span>Commencer le quiz</span>
+        </button>
+      </div>
+
+      <section class="parchemin parchemin--petit" aria-labelledby="titre-records">
+        <h2 id="titre-records" class="bloc__titre">Tableau d'honneur</h2>
+        <ul id="liste-records" class="records"></ul>
+        <button type="button" class="lien lien--discret" id="btn-effacer-records">Effacer les records</button>
+      </section>
+    </section>
+
+    <!-- ===================== ÉCRAN DU QUIZ ===================== -->
+    <section id="ecran-quiz" class="ecran" aria-label="Quiz en cours">
+      <div class="barre-haut">
+        <button type="button" class="lien lien--clair" id="btn-quitter">← Quitter</button>
+        <div class="infos">
+          <span class="pastille" id="pastille-niveau"></span>
+          <span class="score-direct">Score : <strong id="score-direct">0</strong></span>
+        </div>
+      </div>
+
+      <div class="progression" aria-hidden="true"><div class="progression__remplissage" id="progression"></div></div>
+      <p class="compteur" id="compteur"></p>
+
+      <h2 class="bandeau-film" id="bandeau-film" aria-live="polite"></h2>
+
+      <article class="parchemin carte-question" id="carte-question">
+        <p class="etiquette-film" id="etiquette-film"></p>
+        <div class="minuteur" id="minuteur" hidden>
+          <div class="minuteur__barre"><div class="minuteur__remplissage" id="minuteur-remplissage"></div></div>
+          <span class="minuteur__texte" id="minuteur-texte" aria-live="off"></span>
+        </div>
+        <h3 class="question" id="texte-question"></h3>
+        <div class="reponses" id="reponses" role="group" aria-label="Réponses possibles"></div>
+
+        <div class="outils">
+          <button type="button" class="bouton bouton--secondaire" id="btn-indice">
+            Indice 50/50 <span class="compte" id="compte-indices"></span>
+          </button>
+        </div>
+
+        <div class="explication" id="explication" hidden aria-live="polite">
+          <p class="explication__verdict" id="verdict"></p>
+          <p class="explication__texte" id="texte-explication"></p>
+          <button type="button" class="bouton bouton--principal" id="btn-suivant">Question suivante</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===================== ÉCRAN DE FIN ===================== -->
+    <section id="ecran-fin" class="ecran" aria-labelledby="titre-fin">
+      <div class="parchemin resultat">
+        <p class="resultat__sur-titre" id="resultat-niveau"></p>
+        <h2 id="titre-fin" class="resultat__message"></h2>
+        <div class="resultat__score">
+          <div class="sceau">
+            <span id="resultat-pourcentage">0 %</span>
+          </div>
+          <p><strong id="resultat-score">0 / 0</strong> bonnes réponses</p>
+          <p class="nouveau-record" id="nouveau-record" hidden>✦ Nouveau record pour ce niveau ! ✦</p>
+        </div>
+        <div class="boutons-fin">
+          <button type="button" class="bouton bouton--principal" id="btn-rejouer">Rejouer</button>
+          <button type="button" class="bouton bouton--secondaire" id="btn-menu">Changer les réglages</button>
+        </div>
+      </div>
+
+      <div class="parchemin" id="bloc-erreurs">
+        <h3 class="bloc__titre" id="titre-erreurs">Vos erreurs</h3>
+        <ol class="erreurs" id="liste-erreurs"></ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">Quiz de fans, non officiel. Visuels originaux réalisés en CSS.</footer>
+
+  <!-- Données : la liste des films puis un fichier de questions par film -->
+  <script src="questions/films.js"></script>
+  <script src="questions/film1-ecole-des-sorciers.js"></script>
+  <script src="questions/film2-chambre-des-secrets.js"></script>
+  <script src="questions/film3-prisonnier-d-azkaban.js"></script>
+  <script src="questions/film4-coupe-de-feu.js"></script>
+  <script src="questions/film5-ordre-du-phenix.js"></script>
+  <script src="questions/film6-prince-de-sang-mele.js"></script>
+  <script src="questions/film7-reliques-1.js"></script>
+  <script src="questions/film8-reliques-2.js"></script>
+  <!-- Logique de l'application -->
+  <script src="js/app.js"></script>
+</body>
+</html>
