@@ -80,3 +80,55 @@ QUIZ.ajouter(7, {
     { question: "Pourquoi Xenophilius Lovegood tente-t-il de livrer le trio aux Mangemorts ?", reponse: "Les Mangemorts ont enlevé sa fille Luna", leurres: ["Il veut la prime pour Harry", "Il est sous l'Imperium", "Il croit Harry coupable de la mort de Dumbledore"], explication: "Il espère récupérer Luna en échange de Harry." },
   ]
 });
+
+/* Questions supplémentaires */
+QUIZ.ajouter(7, {
+  facile: [
+    { question: "Quel elfe de maison sert au square Grimmaurd ?", reponse: "Kreattur", leurres: ["Dobby", "Winky", "Hokey"], explication: "Il appartient désormais à Harry, l'héritier de Sirius." },
+    { question: "Que font les Dursley au début du film ?", reponse: "Ils quittent Privet Drive pour se cacher", leurres: ["Ils partent en croisière", "Ils accueillent les Weasley", "Ils déménagent à Londres"], explication: "Ils ne sont plus en sécurité sans la protection de Harry." },
+    { question: "Dans quel village sont enterrés les parents de Harry ?", reponse: "Godric's Hollow", leurres: ["Pré-au-Lard", "Little Whinging", "Loutry Ste Chaspoule"], explication: "Harry et Hermione s'y rendent le soir de Noël." },
+    { question: "Quel serpent accompagne Voldemort ?", reponse: "Nagini", leurres: ["Aragog", "Crockdur", "Basilic"], explication: "C'est lui qui attaque Harry à Godric's Hollow." },
+    { question: "Comment le trio garde-t-il le médaillon de Serpentard ?", reponse: "Chacun le porte à son tour", leurres: ["Hermione le garde dans son sac", "Il est enterré près de la tente", "Harry le porte tout le temps"], explication: "Le médaillon rend son porteur sombre et irritable." },
+    { question: "Pourquoi le trio a-t-il du mal à détruire le médaillon ?", reponse: "Les sorts ordinaires ne l'abîment pas", leurres: ["Il est perdu", "Il est trop lourd", "Voldemort le protège en personne"], explication: "Il faut une arme capable de détruire un Horcruxe." },
+    { question: "Quelle amie du trio est retenue dans la cave du manoir Malefoy ?", reponse: "Luna Lovegood", leurres: ["Ginny Weasley", "Cho Chang", "Lavande Brown"], explication: "Elle est prisonnière avec Ollivander." },
+    { question: "Où Voldemort réunit-il les Mangemorts au début du film ?", reponse: "Au manoir Malefoy", leurres: ["À Poudlard", "Au ministère de la Magie", "À Azkaban"], explication: "Les Malefoy sont humiliés dans leur propre demeure." },
+    { question: "Que décident Harry, Ron et Hermione cette année ?", reponse: "Ne pas retourner à Poudlard", leurres: ["Devenir Aurors", "Partir à l'étranger", "Travailler à Gringotts"], explication: "Ils partent à la recherche des Horcruxes." },
+    { question: "Qui embrasse Harry pendant les préparatifs du mariage ?", reponse: "Ginny Weasley", leurres: ["Hermione Granger", "Fleur Delacour", "Cho Chang"], explication: "George les surprend." }
+  ],
+  moyen: [
+    { question: "Quel surnom le Ministère donne-t-il à Harry sur ses affiches ?", reponse: "Indésirable n°1", leurres: ["Ennemi public", "Le Survivant", "Le traître"], explication: "Son visage est placardé partout." },
+    { question: "Que fait Hermione aux deux Mangemorts qui les attaquent dans le café ?", reponse: "Elle efface leur mémoire", leurres: ["Elle les tue", "Elle les livre au Ministère", "Elle les change en rats"], explication: "Le trio ne veut laisser aucune trace." },
+    { question: "Que donne Harry à Kreattur ?", reponse: "Le faux médaillon de Regulus", leurres: ["Un vêtement", "Une photo de Sirius", "Sa cape d'invisibilité"], explication: "Le cadeau touche profondément l'elfe." },
+    { question: "Quel sort Harry lance-t-il sur Ombrage au tribunal du Ministère ?", reponse: "Stupéfix", leurres: ["Expelliarmus", "Avada Kedavra", "Oubliettes"], explication: "Il ne supporte pas d'entendre ses mensonges." },
+    { question: "Quelle née-Moldue le trio sauve-t-il de la commission d'Ombrage ?", reponse: "Mary Cattermole", leurres: ["Mafalda Hopkirk", "Bathilda Tourdesac", "Hannah Abbot"], explication: "Ron, déguisé en son mari, l'aide à s'enfuir." },
+    { question: "Jusqu'à quel âge la Trace permet-elle de repérer la magie d'un jeune sorcier ?", reponse: "17 ans", leurres: ["15 ans", "16 ans", "18 ans"], explication: "C'est pourquoi Harry doit fuir sans magie avant son anniversaire." },
+    { question: "Qui devient directeur de Poudlard ?", reponse: "Severus Rogue", leurres: ["Minerva McGonagall", "Dolores Ombrage", "Lucius Malefoy"], explication: "La nouvelle paraît dans la Gazette du sorcier." },
+    { question: "Qui a écrit un livre dévoilant les secrets de Dumbledore ?", reponse: "Rita Skeeter", leurres: ["Bathilda Tourdesac", "Xenophilius Lovegood", "Elphias Doge"], explication: "Hermione le lit pour en apprendre plus." },
+    { question: "À quoi ressemble le symbole des Reliques de la Mort ?", reponse: "Un triangle, un cercle et un trait vertical", leurres: ["Un éclair dans un cercle", "Une tête de mort et un serpent", "Trois cercles entrelacés"], explication: "Chaque forme représente une Relique." },
+    { question: "Que reproche Ron à Harry avant de les quitter ?", reponse: "Il croit qu'Hermione le préfère à lui", leurres: ["Il l'accuse d'avoir tué Dumbledore", "Il lui reproche d'avoir perdu l'épée", "Il veut diriger le groupe"], explication: "Le médaillon fait remonter ses peurs les plus profondes." },
+  ],
+  difficile: [
+    { question: "Quelle tante des Weasley raconte des ragots sur Dumbledore au mariage ?", reponse: "Muriel", leurres: ["Andromeda", "Petunia", "Pomona"], explication: "Elle parle à Harry du passé trouble de la famille Dumbledore." },
+    { question: "Quel objet Harry emporte-t-il de chez Bathilda Tourdesac ?", reponse: "La photo d'un jeune homme blond", leurres: ["Un livre de contes", "Une baguette", "Une clé de Gringotts"], explication: "Il s'agit du jeune Grindelwald." },
+    { question: "Quelle statue domine désormais l'atrium du Ministère ?", reponse: "Des sorciers assis sur des Moldus écrasés", leurres: ["Une statue de Dumbledore", "Une fontaine de phénix", "Un dragon en or"], explication: "On y lit l'idée que la magie est puissance." },
+    { question: "Que voit Harry dans son éclat de miroir ?", reponse: "Un œil bleu", leurres: ["Le visage de Sirius", "Le reflet de Voldemort", "Une lumière dorée"], explication: "Il le prend pour celui de Dumbledore." },
+    { question: "Qui doit dire si le prisonnier défiguré est bien Harry au manoir Malefoy ?", reponse: "Drago Malefoy", leurres: ["Lucius Malefoy", "Bellatrix Lestrange", "Peter Pettigrow"], explication: "Il hésite et refuse d'être affirmatif." },
+    { question: "Que fait Dobby pour permettre au trio de s'enfuir du manoir ?", reponse: "Il fait tomber le lustre", leurres: ["Il met le feu au salon", "Il pétrifie Bellatrix", "Il ouvre une trappe"], explication: "Il désarme aussi Narcissa d'un claquement de doigts." },
+    { question: "Que grave Bellatrix sur le bras d'Hermione ?", reponse: "Le mot « Sang-de-Bourbe »", leurres: ["La Marque des Ténèbres", "Le nom de Voldemort", "Un éclair"], explication: "Une scène qui montre toute la cruauté de Bellatrix." },
+    { question: "Quel loup-garou accompagne les Rafleurs qui capturent le trio ?", reponse: "Fenrir Greyback", leurres: ["Remus Lupin", "Antonin Dolohov", "Yaxley"], explication: "C'est lui qui les mène au manoir Malefoy." },
+    { question: "Quelle formule fait partie des sorts de protection lancés par Hermione autour du campement ?", reponse: "Protego Totalum", leurres: ["Lumos Maxima", "Finite Incantatem", "Accio Tente"], explication: "Le campement devient invisible et inaudible pour les autres." },
+    { question: "Que fait la fausse Bathilda pour isoler Harry d'Hermione ?", reponse: "Elle lui fait signe de la suivre à l'étage", leurres: ["Elle l'invite à prendre le thé", "Elle lui donne une lettre", "Elle l'emmène au cimetière"], explication: "Nagini l'attend dans la chambre." },
+  ],
+  expert: [
+    { question: "Quel objet Harry récupère-t-il sur la porte du bureau d'Ombrage ?", reponse: "L'œil magique de Maugrey", leurres: ["Le Vif d'or", "Une clé", "La baguette de Sirius"], explication: "Ombrage s'en sert pour espionner ses employés." },
+    { question: "Quel problème Ron doit-il régler dans le bureau de Yaxley ?", reponse: "Il y pleut", leurres: ["Il y fait trop chaud", "Il est envahi de rats", "La porte est coincée"], explication: "Ron ignore comment arrêter la pluie." },
+    { question: "Comment les employés du Ministère entrent-ils au travail dans ce film ?", reponse: "En passant par des toilettes", leurres: ["Par une cabine téléphonique", "Par une cheminée publique", "Par un ascenseur de métro"], explication: "Ils descendent par la cuvette pour rejoindre le Ministère." },
+    { question: "Que Ron écoute-t-il régulièrement à la radio ?", reponse: "La liste des sorciers disparus", leurres: ["Les matchs de Quidditch", "Les conseils de Fred et George", "Les discours de Voldemort"], explication: "Il redoute d'y entendre le nom d'un proche." },
+    { question: "Comment s'appelle la sœur de Dumbledore ?", reponse: "Ariana", leurres: ["Kendra", "Arabella", "Aurora"], explication: "Sa mort reste un secret douloureux pour la famille." },
+    { question: "Quelle Relique le troisième frère du conte obtient-il ?", reponse: "La cape d'invisibilité", leurres: ["La baguette de sureau", "La pierre de résurrection", "Un médaillon"], explication: "Il se cache ainsi de la Mort jusqu'à sa vieillesse." },
+    { question: "Quelle Relique le deuxième frère du conte obtient-il ?", reponse: "La pierre de résurrection", leurres: ["La cape d'invisibilité", "La baguette de sureau", "Un miroir"], explication: "Il s'en sert pour rappeler sa bien-aimée." },
+    { question: "Quelle Relique le premier frère du conte demande-t-il ?", reponse: "La baguette de sureau", leurres: ["La pierre de résurrection", "La cape d'invisibilité", "Une épée"], explication: "Il veut une baguette invincible." },
+    { question: "Comment Hedwige meurt-elle pendant la fuite de Privet Drive ?", reponse: "En s'interposant pour protéger Harry", leurres: ["En percutant un arbre", "En s'échappant de sa cage", "Brûlée par un dragon"], explication: "Un sort la frappe en plein vol." },
+    { question: "Combien d'amis de Harry prennent son apparence pour la fuite de Privet Drive ?", reponse: "Six", leurres: ["Quatre", "Cinq", "Sept"], explication: "Avec le vrai Harry, cela fait sept Potter." }
+  ]
+});

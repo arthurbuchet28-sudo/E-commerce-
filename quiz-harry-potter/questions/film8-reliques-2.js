@@ -80,3 +80,55 @@ QUIZ.ajouter(8, {
     { question: "Que se passe-t-il pour Voldemort à l'instant de sa mort ?", reponse: "Son corps se désagrège en lambeaux", leurres: ["Il disparaît dans un éclair vert", "Il se transforme en serpent", "Il tombe en cendres d'un coup"], explication: "Il ne reste plus rien de lui." }
   ]
 });
+
+/* Questions supplémentaires */
+QUIZ.ajouter(8, {
+  facile: [
+    { question: "Quels amis s'embrassent enfin dans la Chambre des secrets ?", reponse: "Ron et Hermione", leurres: ["Harry et Ginny", "Neville et Luna", "Fred et Angelina"], explication: "Ils viennent de détruire la coupe de Poufsouffle." },
+    { question: "Qui est l'épouse de Harry dans l'épilogue ?", reponse: "Ginny", leurres: ["Hermione", "Luna", "Cho"], explication: "Ils accompagnent leurs enfants à la gare." },
+    { question: "Qui est l'épouse de Ron dans l'épilogue ?", reponse: "Hermione", leurres: ["Lavande", "Luna", "Fleur"], explication: "Leur fille Rose entre à Poudlard." },
+    { question: "Quel sortilège Harry lance-t-il lors du duel final contre Voldemort ?", reponse: "Expelliarmus", leurres: ["Avada Kedavra", "Sectumsempra", "Stupéfix"], explication: "Son sort de désarmement favori." },
+    { question: "Que font les Malefoy pendant la bataille finale ?", reponse: "Ils partent sans combattre", leurres: ["Ils se battent aux côtés de Voldemort", "Ils défendent Poudlard", "Ils se cachent dans la Forêt"], explication: "Ils ne pensent plus qu'à sauver leur famille." },
+    { question: "Qu'annonce Voldemort aux défenseurs de Poudlard après son passage dans la forêt ?", reponse: "La mort de Harry", leurres: ["Sa propre défaite", "La fin de la trêve", "La mort de Neville"], explication: "Il croit avoir triomphé." },
+    { question: "D'où Neville sort-il l'épée de Gryffondor ?", reponse: "Du Choixpeau magique", leurres: ["Du lac", "Du bureau de Dumbledore", "D'un coffre de Gringotts"], explication: "Un vrai Gryffondor peut la tirer du Choixpeau." },
+    { question: "Qui organise la défense du château ?", reponse: "Minerva McGonagall", leurres: ["Horace Slughorn", "Argus Rusard", "Severus Rogue"], explication: "Elle fait protéger Poudlard par de puissants sortilèges." },
+    { question: "Quelles créatures géantes attaquent le château avec les Mangemorts ?", reponse: "Des géants", leurres: ["Des dragons", "Des hippogriffes", "Des centaures"], explication: "Ils écrasent tout sur leur passage." },
+    { question: "Dans quelle gare se déroule l'épilogue ?", reponse: "King's Cross", leurres: ["Pré-au-Lard", "Paddington", "Waterloo"], explication: "Les enfants partent du quai 9 3/4." }
+  ],
+  moyen: [
+    { question: "Que fait Gripsec dans les souterrains de Gringotts ?", reponse: "Il s'enfuit avec l'épée de Gryffondor", leurres: ["Il sauve le trio", "Il ferme le coffre", "Il libère le dragon"], explication: "Il ne fait pas confiance aux sorciers." },
+    { question: "Comment Harry apprend-il qu'un Horcruxe se trouve à Poudlard ?", reponse: "Il le voit dans l'esprit de Voldemort", leurres: ["Neville le lui dit", "Il le lit dans un livre", "Dumbledore le lui écrit"], explication: "Le lien entre eux joue cette fois en sa faveur." },
+    { question: "Où McGonagall envoie-t-elle les élèves de Serpentard avant la bataille ?", reponse: "Dans les cachots", leurres: ["Dans la Forêt interdite", "Au Ministère", "Dans la Grande Salle"], explication: "Pansy Parkinson vient de proposer de livrer Harry." },
+    { question: "Comment Harry révèle-t-il qu'il est toujours vivant ?", reponse: "Il saute des bras de Hagrid", leurres: ["Il parle à Voldemort", "Il ouvre les yeux devant Narcissa", "Il envoie un Patronus"], explication: "La bataille reprend aussitôt." },
+    { question: "Que fait Harry de la pierre de résurrection dans la forêt ?", reponse: "Il la laisse tomber", leurres: ["Il la garde dans sa poche", "Il la donne à Hagrid", "Il la brise"], explication: "Il s'avance seul vers Voldemort." },
+    { question: "Comment Voldemort protège-t-il Nagini pendant la bataille ?", reponse: "Dans une sphère magique", leurres: ["Dans un coffre", "Dans sa cape", "Dans une cage d'or"], explication: "Le serpent est l'un de ses derniers Horcruxes." },
+    { question: "Qu'est-ce que la créature cachée sous un banc, à King's Cross ?", reponse: "Le morceau d'âme de Voldemort qui était en Harry", leurres: ["Un elfe blessé", "Le Basilic", "Un Détraqueur"], explication: "Dumbledore dit qu'on ne peut rien pour elle." },
+    { question: "Quel objet était caché dans le Vif d'or légué par Dumbledore ?", reponse: "La pierre de résurrection", leurres: ["La bague de Gaunt entière", "Une clé de Gringotts", "Une lettre de Lily"], explication: "Le Vif d'or s'ouvre au moment où Harry accepte de mourir." },
+    { question: "Qu'est-ce que le sortilège de Voldemort détruit dans la forêt ?", reponse: "Le morceau de son âme logé en Harry", leurres: ["La baguette de Harry", "La pierre de résurrection", "Rien du tout"], explication: "Harry, lui, peut choisir de revenir." },
+    { question: "Que fait Voldemort au bouclier magique qui entoure Poudlard ?", reponse: "Il le détruit", leurres: ["Il le traverse en secret", "Il le renforce", "Il le contourne par le lac"], explication: "Les Mangemorts peuvent alors attaquer." }
+  ],
+  difficile: [
+    { question: "Que demande le gobelin de Gringotts à la fausse Bellatrix ?", reponse: "De montrer sa baguette", leurres: ["Sa clé", "Une pièce d'identité", "Un mot de passe"], explication: "Le trio doit alors utiliser l'Imperium." },
+    { question: "En quel bois est la baguette de Drago, selon Ollivander ?", reponse: "En aubépine", leurres: ["En houx", "En if", "En sureau"], explication: "Harry l'a prise à Drago au manoir Malefoy." },
+    { question: "Qui Voldemort envoie-t-il chercher Rogue avant de le tuer ?", reponse: "Lucius Malefoy", leurres: ["Bellatrix", "Drago Malefoy", "Fenrir Greyback"], explication: "Rogue est ensuite conduit jusqu'au hangar à bateaux." },
+    { question: "Dans quelles maisons Lily et Rogue sont-ils répartis, dans les souvenirs de Rogue ?", reponse: "Lily à Gryffondor, Rogue à Serpentard", leurres: ["Tous deux à Gryffondor", "Tous deux à Serpentard", "Lily à Serdaigle, Rogue à Serpentard"], explication: "Une séparation qui les éloigne peu à peu." },
+    { question: "Comment Harry entraîne-t-il Voldemort hors d'une tour du château ?", reponse: "Il saute dans le vide en l'agrippant", leurres: ["Il le pousse par une fenêtre", "Il l'attire dans un escalier", "Il le fait léviter"], explication: "Ils tombent ensemble en se battant." },
+    { question: "Comment Harry appelle-t-il Voldemort pour le provoquer pendant le combat ?", reponse: "Tom", leurres: ["Seigneur", "Jedusor l'Ancien", "Monsieur"], explication: "Il lui rappelle qu'il n'est qu'un homme." },
+    { question: "Quel élève accompagne Drago et Goyle dans la Salle sur Demande ?", reponse: "Blaise Zabini", leurres: ["Vincent Crabbe", "Théodore Nott", "Pansy Parkinson"], explication: "Il est lui aussi sauvé des flammes." },
+    { question: "Que déclenche l'arrivée du trio à Pré-au-Lard ?", reponse: "Une alarme", leurres: ["Une avalanche", "Une tempête", "Une explosion"], explication: "Les Mangemorts surveillent le village." },
+    { question: "Quelle baguette Hermione utilise-t-elle pour se faire passer pour Bellatrix ?", reponse: "La baguette de Bellatrix", leurres: ["Sa propre baguette", "La baguette de Drago", "La baguette de sureau"], explication: "Elle a été récupérée au manoir Malefoy." },
+    { question: "Qui Hermione sauve-t-elle de Fenrir Greyback pendant la bataille ?", reponse: "Lavande Brown", leurres: ["Cho Chang", "Luna Lovegood", "Ginny Weasley"], explication: "Elle repousse le loup-garou d'un sort." }
+  ],
+  expert: [
+    { question: "Que lance Trelawney sur les ennemis pendant la bataille ?", reponse: "Des boules de cristal", leurres: ["Des tasses de thé", "Des cartes de tarot", "Des bougies"], explication: "Une manière originale de défendre le château." },
+    { question: "En quel bois est la baguette de Bellatrix, selon Ollivander ?", reponse: "En noyer", leurres: ["En chêne", "En aubépine", "En saule"], explication: "Il la décrit comme peu commode." },
+    { question: "Quelle forme prend le Patronus d'Aberforth ?", reponse: "Une chèvre", leurres: ["Un phénix", "Un cerf", "Un loup"], explication: "Il éloigne ainsi les Mangemorts de son pub." },
+    { question: "Que fait Rogue en découvrant Lily morte à Godric's Hollow ?", reponse: "Il serre son corps en pleurant", leurres: ["Il s'enfuit aussitôt", "Il emporte Harry", "Il prévient Dumbledore par Patronus"], explication: "Un souvenir qui montre son amour pour elle." },
+    { question: "Qui donne à Harry la fiole pour recueillir les souvenirs de Rogue ?", reponse: "Hermione", leurres: ["Ron", "Rogue lui-même", "Neville"], explication: "Rogue lui demande de prendre ses larmes." },
+    { question: "De qui faut-il avoir pitié, selon Dumbledore à King's Cross ?", reponse: "Des vivants, surtout ceux qui vivent sans amour", leurres: ["Des morts", "Des Moldus", "Des Mangemorts emprisonnés"], explication: "Il ne faut pas plaindre les morts, dit-il à Harry." },
+    { question: "Que répond Dumbledore quand Harry demande si leur rencontre se passe dans sa tête ?", reponse: "Que cela ne l'empêche pas d'être réel", leurres: ["Que c'est un rêve", "Que Harry est mort", "Qu'il ne sait pas"], explication: "Une des répliques les plus célèbres du film, ici résumée." },
+    { question: "Combien de temps Voldemort accorde-t-il dans son second message pour que Harry se rende ?", reponse: "Une heure", leurres: ["Dix minutes", "Jusqu'à l'aube", "Une journée"], explication: "Il ordonne aussi à ses troupes de se retirer pendant ce temps." },
+    { question: "Que demande Harry à Neville avant de partir dans la forêt ?", reponse: "De tuer le serpent", leurres: ["De protéger Ginny", "De garder la baguette de sureau", "D'avertir McGonagall"], explication: "Neville tiendra parole." },
+    { question: "Comment le trio échappe-t-il au Feudeymon ?", reponse: "Sur des balais trouvés dans la salle", leurres: ["Par une porte secrète", "En transplanant", "Grâce à Fumseck"], explication: "Ils sauvent Drago et son camarade au passage." }
+  ]
+});

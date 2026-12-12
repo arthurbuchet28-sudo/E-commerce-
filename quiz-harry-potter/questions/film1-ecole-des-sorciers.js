@@ -80,3 +80,62 @@ QUIZ.ajouter(1, {
     { question: "Pourquoi Ollivander trouve-t-il la baguette de Harry « curieuse » ?", reponse: "Sa baguette jumelle a donné la cicatrice à Harry", leurres: ["Elle a appartenu à son père", "Elle a été faite par Dumbledore", "C'est la première qu'il ait fabriquée"], explication: "Les deux baguettes contiennent une plume du même phénix." }
   ]
 });
+
+/* Questions supplémentaires */
+QUIZ.ajouter(1, {
+  facile: [
+    { question: "Quelle matière le professeur Rogue enseigne-t-il ?", reponse: "Les potions", leurres: ["La métamorphose", "La botanique", "Les sortilèges"], explication: "Il ne cache pas son antipathie pour Harry dès le premier cours." },
+    { question: "Comment s'appelle le cousin de Harry ?", reponse: "Dudley", leurres: ["Neville", "Percy", "Vernon"], explication: "Un enfant gâté qui reçoit des montagnes de cadeaux." },
+    { question: "Où Harry dort-il chez les Dursley ?", reponse: "Dans un placard sous l'escalier", leurres: ["Dans le grenier", "Dans la chambre de Dudley", "Dans le garage"], explication: "Son oncle et sa tante le traitent bien moins bien que leur fils." },
+    { question: "Quel objet magique répartit les nouveaux élèves dans les maisons ?", reponse: "Le Choixpeau magique", leurres: ["La Coupe de feu", "Le Miroir du Riséd", "Un vieux grimoire"], explication: "Il suffit de le poser sur la tête de l'élève." },
+    { question: "Comment s'appelle l'école de sorcellerie de Harry ?", reponse: "Poudlard", leurres: ["Beauxbâtons", "Durmstrang", "Gringotts"], explication: "Un immense château au bord d'un lac." },
+    { question: "Quelle professeure accueille les nouveaux élèves le soir de la rentrée ?", reponse: "Le professeur McGonagall", leurres: ["Madame Pomfresh", "Le professeur Chourave", "Madame Bibine"], explication: "Elle les conduit ensuite jusqu'à la Grande Salle." },
+    { question: "Où habite Hagrid à Poudlard ?", reponse: "Dans une cabane près de la Forêt interdite", leurres: ["Dans une tour du château", "Dans les cachots", "Au village de Pré-au-Lard"], explication: "Le trio vient souvent lui rendre visite." },
+    { question: "Comment les lettres de Poudlard arrivent-elles chez les Dursley ?", reponse: "Par des hiboux", leurres: ["Par la poste moldue uniquement", "Par un fantôme", "Par un elfe de maison"], explication: "Des dizaines de hiboux finissent par envahir la maison." },
+    { question: "Quelle maison remporte la coupe des Quatre Maisons à la fin de l'année ?", reponse: "Gryffondor", leurres: ["Serpentard", "Serdaigle", "Poufsouffle"], explication: "Les points accordés au dernier moment font basculer le classement." },
+    { question: "Qui a tué les parents de Harry ?", reponse: "Voldemort", leurres: ["Le professeur Quirrell", "Les Dursley", "Un dragon"], explication: "Le sorcier n'a pas réussi à tuer le bébé Harry." },
+    { question: "De quelle couleur est la chouette Hedwige ?", reponse: "Blanche", leurres: ["Noire", "Brune", "Grise"], explication: "Une chouette des neiges, très reconnaissable." }
+  ],
+
+  moyen: [
+    { question: "Dans quelle boutique Harry achète-t-il sa baguette ?", reponse: "Chez Ollivander", leurres: ["Chez Fleury et Bott", "Chez Barjow et Beurk", "Chez Gringotts"], explication: "C'est la baguette qui choisit le sorcier." },
+    { question: "Par quel lieu Hagrid fait-il entrer Harry dans le Chemin de Traverse ?", reponse: "Le Chaudron Baveur", leurres: ["La gare de King's Cross", "Gringotts", "Une cabine téléphonique"], explication: "Il tapote ensuite des briques du mur de la cour avec son parapluie." },
+    { question: "Contre quelle maison Harry joue-t-il son premier match de Quidditch ?", reponse: "Serpentard", leurres: ["Serdaigle", "Poufsouffle", "Gryffondor"], explication: "C'est pendant ce match que son balai est ensorcelé." },
+    { question: "Quelle punition reçoivent les élèves surpris dehors la nuit à cause de Norbert ?", reponse: "Une retenue dans la Forêt interdite", leurres: ["Nettoyer les toilettes", "Une semaine sans Quidditch", "Être renvoyés chez eux"], explication: "Ils doivent aider Hagrid à retrouver une licorne blessée." },
+    { question: "Qui fait entrer Harry dans l'équipe de Quidditch ?", reponse: "Le professeur McGonagall", leurres: ["Le professeur Dumbledore", "Madame Bibine", "Hagrid"], explication: "Elle l'a vu rattraper le Rapeltout en plein vol." },
+    { question: "Quel professeur le trio soupçonne-t-il de vouloir voler la pierre ?", reponse: "Le professeur Rogue", leurres: ["Le professeur McGonagall", "Hagrid", "Le professeur Flitwick"], explication: "Ils se trompent : le coupable est Quirrell." },
+    { question: "À quel étage se trouve le couloir interdit, selon Dumbledore ?", reponse: "Au troisième étage", leurres: ["Au premier étage", "Au septième étage", "Au sous-sol"], explication: "Il l'annonce aux élèves pendant le banquet de rentrée." },
+    { question: "Que murmure Harry pendant que le Choixpeau hésite ?", reponse: "« Pas Serpentard »", leurres: ["« Pas Gryffondor »", "« Comme mes parents »", "« Avec Ron »"], explication: "Le Choixpeau tient compte de son choix." },
+    { question: "Par où des dizaines de lettres envahissent-elles le salon des Dursley ?", reponse: "Par la cheminée", leurres: ["Par la fenêtre du grenier", "Par la boîte aux lettres", "Par la porte du garage"], explication: "L'oncle Vernon décide alors de fuir avec toute la famille." },
+    { question: "Pourquoi Quirrell ne peut-il pas toucher Harry sans se brûler ?", reponse: "Harry est protégé par l'amour de sa mère", leurres: ["Harry porte la cape d'invisibilité", "Harry tient la pierre philosophale", "Dumbledore a ensorcelé Harry"], explication: "Dumbledore le lui explique à l'infirmerie." },
+    { question: "Quelle particularité ont les escaliers de Poudlard ?", reponse: "Ils changent de place", leurres: ["Ils parlent", "Ils sont invisibles la nuit", "Ils montent tout seuls jusqu'au toit"], explication: "C'est ainsi que le trio se retrouve dans le couloir interdit." },
+    { question: "Que se passe-t-il pour Dudley au zoo ?", reponse: "Il se retrouve enfermé dans l'enclos du serpent", leurres: ["Il est mordu par un lion", "Il tombe dans le bassin des pingouins", "Il se perd dans la foule"], explication: "La vitre disparaît puis réapparaît d'un coup." },
+    { question: "Que Hagrid offre-t-il à Harry à la fin du film ?", reponse: "Un album de photos de ses parents", leurres: ["Un nouveau balai", "Un œuf de dragon", "Un Rapeltout"], explication: "Harry découvre enfin le visage de ses parents souriants." }
+  ],
+
+  difficile: [
+    { question: "Comment s'appelle le fantôme de la maison Gryffondor ?", reponse: "Nick Quasi-Sans-Tête", leurres: ["Le Baron sanglant", "Le Moine gras", "Peeves"], explication: "Il montre volontiers sa tête presque détachée." },
+    { question: "Quelles friandises ont des goûts imprévisibles ?", reponse: "Les Dragées surprises de Bertie Crochue", leurres: ["Les Chocogrenouilles", "Les Fizwizbiz", "Les Gommes de limace"], explication: "On peut tomber sur un parfum délicieux… ou franchement immonde." },
+    { question: "Quelle balle les poursuiveurs doivent-ils lancer dans les anneaux ?", reponse: "Le Souafle", leurres: ["Le Cognard", "Le Vif d'or", "Le Boursouflet"], explication: "Olivier Dubois présente toutes les balles à Harry." },
+    { question: "Combien de points rapporte un but marqué avec le Souafle ?", reponse: "10 points", leurres: ["5 points", "50 points", "150 points"], explication: "Bien moins que le Vif d'or, qui en vaut 150." },
+    { question: "Quel est le rôle des batteurs au Quidditch ?", reponse: "Renvoyer les Cognards", leurres: ["Garder les anneaux", "Attraper le Vif d'or", "Marquer des buts"], explication: "Ils protègent leurs coéquipiers avec une batte." },
+    { question: "Combien de joueurs compte une équipe de Quidditch ?", reponse: "Sept", leurres: ["Cinq", "Six", "Onze"], explication: "Trois poursuiveurs, deux batteurs, un gardien et un attrapeur." },
+    { question: "Quel est le point faible de Touffu, révélé par Hagrid ?", reponse: "La musique l'endort", leurres: ["Il a peur du feu", "Il déteste la lumière", "Il obéit aux mots de passe"], explication: "Hagrid le laisse échapper sans le vouloir." },
+    { question: "Quel frère de Ron est préfet de Gryffondor ?", reponse: "Percy", leurres: ["Fred", "George", "Bill"], explication: "Il guide les nouveaux élèves jusqu'à la salle commune." },
+    { question: "Quelle matière Quirrell enseigne-t-il ?", reponse: "La défense contre les forces du Mal", leurres: ["L'histoire de la magie", "L'astronomie", "Les potions"], explication: "Il paraît timide et bégaye beaucoup." },
+    { question: "Qui conduit les élèves punis jusqu'à la cabane de Hagrid pour leur retenue ?", reponse: "Argus Rusard", leurres: ["Le professeur Rogue", "Le professeur McGonagall", "Percy Weasley"], explication: "Il se réjouit de les voir partir dans la forêt." }
+  ],
+
+  expert: [
+    { question: "Sur quel parfum Dumbledore tombe-t-il en mangeant une Dragée surprise à la fin du film ?", reponse: "Cire d'oreille", leurres: ["Chou de Bruxelles", "Crotte de nez", "Sardine"], explication: "Il raconte avoir déjà eu une mauvaise expérience avec un parfum vomi." },
+    { question: "Quel nom Hagrid laisse-t-il échapper alors qu'il n'aurait pas dû ?", reponse: "Nicolas Flamel", leurres: ["Albus Dumbledore", "Severus Rogue", "Tom Jedusor"], explication: "Le trio se met aussitôt à chercher qui il est." },
+    { question: "Quelle précision étonnante figure sur l'adresse de la première lettre de Harry ?", reponse: "Le placard sous l'escalier", leurres: ["La couleur de ses yeux", "Son deuxième prénom", "L'heure de sa naissance"], explication: "L'expéditeur sait exactement où il dort." },
+    { question: "Combien de cadeaux d'anniversaire Dudley reçoit-il ?", reponse: "36", leurres: ["12", "24", "50"], explication: "Il se plaint : l'année précédente, il en avait 37." },
+    { question: "Où Hermione montre-t-elle à Harry que son père était attrapeur ?", reponse: "Dans la salle des trophées", leurres: ["À la bibliothèque", "Dans la Grande Salle", "Dans le bureau de McGonagall"], explication: "Le nom de James Potter est gravé sur une plaque." },
+    { question: "Avec qui Harry part-il dans la forêt pendant la retenue, en plus du chien de Hagrid ?", reponse: "Drago Malefoy", leurres: ["Neville Londubat", "Ron Weasley", "Hermione Granger"], explication: "Drago s'enfuit en hurlant à la vue de la silhouette encapuchonnée." },
+    { question: "Quel sortilège Hermione lance-t-elle à Neville pour pouvoir sortir de la salle commune ?", reponse: "Petrificus Totalus", leurres: ["Stupéfix", "Locomotor Mortis", "Silencio"], explication: "Neville tombe tout raide, comme une planche." },
+    { question: "Pourquoi l'oncle Vernon se réjouit-il le dimanche ?", reponse: "Il n'y a pas de courrier ce jour-là", leurres: ["Il ne travaille pas", "Dudley est chez sa tante", "Il va à la pêche"], explication: "Les lettres arrivent quand même, par dizaines." },
+    { question: "À quoi Drago dit-il reconnaître un Weasley ?", reponse: "Aux cheveux roux et aux vêtements d'occasion", leurres: ["À sa baguette cassée", "À son accent", "À son rat"], explication: "Une moquerie lancée à Ron dès l'arrivée à Poudlard." },
+    { question: "Pourquoi Dumbledore accorde-t-il 50 points à Ron au banquet de fin ?", reponse: "Pour la meilleure partie d'échecs jouée depuis longtemps", leurres: ["Pour avoir sauvé Hermione du troll", "Pour sa victoire au Quidditch", "Pour avoir retrouvé Croûtard"], explication: "Une récompense pour son sacrifice sur l'échiquier géant." }
+  ]
+});

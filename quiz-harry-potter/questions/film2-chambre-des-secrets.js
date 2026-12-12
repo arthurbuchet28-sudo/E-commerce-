@@ -79,3 +79,58 @@ QUIZ.ajouter(2, {
     { question: "Quel objet Harry cache-t-il dans le journal pour libérer Dobby ?", reponse: "Sa chaussette", leurres: ["Son écharpe", "Un gant", "Sa cravate"], explication: "Lucius jette le journal… et Dobby attrape la chaussette." }
   ]
 });
+
+/* Questions supplémentaires */
+QUIZ.ajouter(2, {
+  facile: [
+    { question: "Qui est le père de Drago Malefoy ?", reponse: "Lucius Malefoy", leurres: ["Igor Karkaroff", "Cornelius Fudge", "Gilderoy Lockhart"], explication: "Un sorcier influent, hostile à Dumbledore." },
+    { question: "Quel ami de Harry casse sa baguette dans l'accident de la voiture volante ?", reponse: "Ron", leurres: ["Hermione", "Neville", "Ginny"], explication: "Sa baguette rafistolée lui joue ensuite de mauvais tours." },
+    { question: "Qui revient à Poudlard sous les acclamations à la fin du film ?", reponse: "Hagrid", leurres: ["Lockhart", "Dobby", "Lucius Malefoy"], explication: "Il est enfin innocenté." },
+    { question: "Qui est la petite sœur de Ron ?", reponse: "Ginny", leurres: ["Hermione", "Luna", "Fleur"], explication: "Elle entre en première année à Poudlard." },
+    { question: "Comment s'appelle le phénix de Dumbledore ?", reponse: "Fumseck", leurres: ["Hedwige", "Buck", "Errol"], explication: "Il vient en aide à Harry dans la Chambre." },
+    { question: "Quel club Lockhart organise-t-il pour apprendre à se défendre ?", reponse: "Un club de duel", leurres: ["Un club de Quidditch", "Un club d'échecs", "Un club de potions"], explication: "La première séance tourne mal." },
+    { question: "Qu'est-ce qui sauve Harry et Ron des araignées géantes ?", reponse: "La voiture volante", leurres: ["Hagrid", "Fumseck", "Dumbledore"], explication: "Devenue sauvage, elle vivait dans la forêt." },
+    { question: "Qu'arrive-t-il à Lockhart à la fin du film ?", reponse: "Il perd la mémoire", leurres: ["Il est envoyé à Azkaban", "Il devient directeur", "Il est changé en statue"], explication: "Son propre sortilège s'est retourné contre lui." },
+    { question: "Qui de nombreux élèves soupçonnent-ils d'être l'héritier de Serpentard ?", reponse: "Harry", leurres: ["Ron", "Hermione", "Neville"], explication: "Parce qu'il parle aux serpents." },
+    { question: "Que fait le Saule cogneur à ceux qui s'approchent trop près ?", reponse: "Il les frappe avec ses branches", leurres: ["Il les endort", "Il les avale", "Il leur parle"], explication: "Harry et Ron en font les frais dès leur arrivée." }
+  ],
+
+  moyen: [
+    { question: "Pourquoi Harry et Ron ratent-ils le Poudlard Express ?", reponse: "Le passage vers la voie 9 ¾ est bloqué", leurres: ["Ils se sont réveillés trop tard", "Leur train est parti en avance", "Ils ont perdu leurs billets"], explication: "Dobby l'avait bloqué pour empêcher Harry de partir." },
+    { question: "Dans quelle boutique de l'Allée des Embrumes Harry voit-il Drago et son père ?", reponse: "Barjow et Beurk", leurres: ["Fleury et Bott", "Ollivander", "Zonko"], explication: "Harry se cache dans une armoire pour ne pas être vu." },
+    { question: "Que se passe-t-il quand Harry écrit dans le journal de Jedusor ?", reponse: "L'encre disparaît et le journal lui répond", leurres: ["Le journal prend feu", "Une voix sort des pages", "Les pages se remplissent d'images de Voldemort"], explication: "Le journal l'emmène ensuite dans un souvenir." },
+    { question: "Qu'obtient Lucius Malefoy contre Dumbledore au cours du film ?", reponse: "Sa suspension de son poste de directeur", leurres: ["Son arrestation", "Son renvoi d'Angleterre", "La fermeture de Poudlard"], explication: "Dumbledore laisse entendre qu'il ne sera jamais vraiment parti." },
+    { question: "Pourquoi Harry est-il le seul à entendre une voix dans les murs ?", reponse: "Parce qu'il comprend le Fourchelang", leurres: ["Parce qu'il porte la cape d'invisibilité", "Parce qu'il est ensorcelé", "Parce que Dobby lui parle"], explication: "C'est le basilic qui se déplace dans le château." },
+    { question: "Selon Dumbledore, qu'est-ce qui montre vraiment qui nous sommes ?", reponse: "Nos choix", leurres: ["Nos dons", "Notre sang", "Notre maison"], explication: "Harry craint de ressembler à Voldemort, mais a choisi Gryffondor." },
+    { question: "Qu'est-ce qui prouve à Harry qu'il est un vrai Gryffondor ?", reponse: "Il a sorti l'épée de Gryffondor du Choixpeau", leurres: ["Il a battu Drago au Quidditch", "Il parle aux serpents", "Le Choixpeau le lui confirme par écrit"], explication: "Seul un vrai Gryffondor pouvait le faire." },
+    { question: "Où le trio prépare-t-il le Polynectar ?", reponse: "Dans les toilettes de Mimi Geignarde", leurres: ["Dans la salle commune", "Dans le cachot de Rogue", "Dans la cabane de Hagrid"], explication: "Personne n'y va jamais." },
+    { question: "Que fait Lockhart quand on lui demande d'aller sauver Ginny ?", reponse: "Il fait ses valises pour s'enfuir", leurres: ["Il fonce vers la Chambre", "Il prévient le Ministère", "Il s'évanouit"], explication: "Harry et Ron l'obligent à les accompagner." },
+    { question: "Qui descend avec Harry dans les souterrains de la Chambre ?", reponse: "Ron et Lockhart", leurres: ["Hermione et Ron", "Dumbledore et Hagrid", "Ginny et Neville"], explication: "Un éboulement sépare Ron de Harry." }
+  ],
+
+  difficile: [
+    { question: "Que Lockhart offre-t-il à Harry chez Fleury et Bott ?", reponse: "La collection complète de ses livres", leurres: ["Une plume dédicacée", "Un portrait de lui", "Une place à son club"], explication: "Il en profite pour poser avec lui devant les photographes." },
+    { question: "Quelle retenue Harry fait-il après l'affaire de la voiture volante ?", reponse: "Aider Lockhart à répondre au courrier de ses admirateurs", leurres: ["Nettoyer les cachots", "Récurer les chaudrons de Rogue", "Ranger la bibliothèque"], explication: "C'est là qu'il entend une voix dans les murs." },
+    { question: "Quelle retenue Ron fait-il pendant ce temps ?", reponse: "Faire briller les trophées sans magie", leurres: ["Aider Hagrid à nourrir les créatures", "Laver le Saule cogneur", "Trier les hiboux de la volière"], explication: "Une corvée qui lui donne… des limaces." },
+    { question: "Combien de temps dure l'effet du Polynectar d'après Hermione ?", reponse: "Une heure", leurres: ["Dix minutes", "Une journée", "Une semaine"], explication: "Le trio doit faire vite chez les Serpentard." },
+    { question: "Avec quoi soigne-t-on les élèves pétrifiés ?", reponse: "Une potion à base de mandragores", leurres: ["Des larmes de phénix", "Du sang de licorne", "Un bézoard"], explication: "Il faut attendre que les mandragores soient mûres." },
+    { question: "Qu'est-ce qu'un « Sang-de-Bourbe », selon cette insulte ?", reponse: "Un sorcier né de parents moldus", leurres: ["Un sorcier sans pouvoir", "Un elfe libéré", "Un sorcier de Serpentard"], explication: "Une insulte qui choque profondément les amis d'Hermione." },
+    { question: "Que fait Dobby quand il dit du mal de ses maîtres ?", reponse: "Il se punit lui-même", leurres: ["Il disparaît", "Il pleure toute la nuit", "Il change de couleur"], explication: "Il se cogne la tête contre les meubles." },
+    { question: "Que fait Fumseck au basilic dans la Chambre ?", reponse: "Il lui crève les yeux", leurres: ["Il le brûle vif", "Il l'emporte dans les airs", "Il l'endort en chantant"], explication: "Le basilic ne peut plus tuer par son regard." },
+    { question: "Où Harry et Hermione emmènent-ils Ron qui crache des limaces ?", reponse: "Chez Hagrid", leurres: ["À l'infirmerie", "Chez Lockhart", "Dans la salle commune"], explication: "Hagrid lui tend une bassine." },
+    { question: "Qui anime le club de duel avec Lockhart ?", reponse: "Le professeur Rogue", leurres: ["Le professeur Flitwick", "Le professeur McGonagall", "Madame Bibine"], explication: "Il ridiculise Lockhart dès la démonstration." }
+  ],
+
+  expert: [
+    { question: "Quelle question Arthur Weasley pose-t-il à Harry sur un objet moldu ?", reponse: "À quoi sert un canard en caoutchouc", leurres: ["Comment marche un téléphone", "Pourquoi les voitures ont des roues", "Ce qu'est une télévision"], explication: "Il est passionné par tout ce que font les Moldus." },
+    { question: "Quel mot de passe ouvre la salle commune de Serpentard ?", reponse: "Sang-pur", leurres: ["Serpent d'argent", "Salazar", "Fourchelang"], explication: "Ron le découvre in extremis." },
+    { question: "Quel livre Lockhart dédicace-t-il chez Fleury et Bott ?", reponse: "Moi, le magicien", leurres: ["Voyages avec les vampires", "Le Monstrueux Livre des Monstres", "Vacances avec les harpies"], explication: "Son autobiographie." },
+    { question: "Quel trophée au nom de T. M. Jedusor Ron découvre-t-il ?", reponse: "Une récompense pour services rendus à l'école", leurres: ["La coupe de Quidditch", "Un prix de potions", "La médaille du meilleur élève"], explication: "Jedusor l'avait reçue pour avoir « attrapé » le coupable." },
+    { question: "Que fait Dobby quand Lucius Malefoy veut attaquer Harry ?", reponse: "Il le repousse d'un geste magique", leurres: ["Il appelle Dumbledore", "Il s'interpose sans rien faire", "Il le transforme en fouine"], explication: "Un elfe libre peut défendre ses amis." },
+    { question: "Où les lutins de Cornouailles suspendent-ils Neville ?", reponse: "Au lustre", leurres: ["Au portemanteau", "À la fenêtre", "Au tableau noir"], explication: "La classe de Lockhart tourne au chaos." },
+    { question: "Où Harry et Ron cachent-ils Crabbe et Goyle endormis ?", reponse: "Dans un placard à balais", leurres: ["Dans les toilettes", "Sous un escalier", "Derrière une armure"], explication: "Il fallait les cacher pour prendre leur place." },
+    { question: "Quelle annonce Dumbledore fait-il en guise de cadeau à la fin de l'année ?", reponse: "Les examens sont annulés", leurres: ["Les vacances sont prolongées", "Le Quidditch reprend", "Une fête au village"], explication: "Les élèves accueillent la nouvelle avec joie." },
+    { question: "Quel détail marque le lavabo qui ouvre la Chambre ?", reponse: "Un petit serpent gravé sur le robinet", leurres: ["Une fissure en forme d'éclair", "Un miroir brisé", "Une tache de sang"], explication: "Il ne coule jamais d'eau de ce robinet." },
+    { question: "Comment descend-on jusqu'à la Chambre des secrets ?", reponse: "En glissant dans un long tuyau", leurres: ["Par un escalier en colimaçon", "Par un ascenseur", "Sur le dos de Fumseck"], explication: "Une longue glissade dans le noir." }
+  ]
+});

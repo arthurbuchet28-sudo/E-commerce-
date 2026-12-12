@@ -63,5 +63,5 @@ Le test complet dans le navigateur (`node tests/test-navigateur.cjs`) demande Pl
 
 ## Contenu
 
-543 questions : 16 à 17 par film et par niveau, sur les films (et non seulement les livres), rédigées avec nos propres mots.
+867 questions : 26 à 30 par film et par niveau (plus de 100 par film), sur les films (et non seulement les livres), rédigées avec nos propres mots.
 Visuels originaux en CSS, polices système. Projet de fans non officiel, sans lien avec les ayants droit.

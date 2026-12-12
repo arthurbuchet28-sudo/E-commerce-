@@ -80,3 +80,55 @@ QUIZ.ajouter(6, {
     { question: "Qui retrouve Harry pétrifié dans le Poudlard Express, après l'attaque de Drago ?", reponse: "Luna Lovegood", leurres: ["Ginny Weasley", "Neville Londubat", "Tonks"], explication: "Drago lui avait aussi cassé le nez d'un coup de pied." },
   ]
 });
+
+/* Questions supplémentaires */
+QUIZ.ajouter(6, {
+  facile: [
+    { question: "Quel rôle Harry obtient-il dans l'équipe de Quidditch de Gryffondor ?", reponse: "Capitaine", leurres: ["Arbitre", "Commentateur", "Remplaçant"], explication: "C'est lui qui organise les sélections de l'équipe." },
+    { question: "À quel poste Ron joue-t-il dans l'équipe de Quidditch ?", reponse: "Gardien", leurres: ["Attrapeur", "Batteur", "Poursuiveur"], explication: "Il garde les trois anneaux de son équipe." },
+    { question: "De qui Hermione est-elle secrètement amoureuse ?", reponse: "De Ron", leurres: ["De Harry", "De Cormac McLaggen", "De Neville"], explication: "Elle souffre de le voir avec Lavande Brown." },
+    { question: "Qui est la mère de Drago ?", reponse: "Narcissa Malefoy", leurres: ["Bellatrix Lestrange", "Pansy Parkinson", "Dolores Ombrage"], explication: "Elle craint pour la vie de son fils." },
+    { question: "Où Harry passe-t-il les vacances de Noël ?", reponse: "Au Terrier, chez les Weasley", leurres: ["Chez les Dursley", "À Poudlard", "Au square Grimmaurd"], explication: "Les fêtes sont interrompues par une attaque de Mangemorts." },
+    { question: "Qui emmène Drago loin de Poudlard après la mort de Dumbledore ?", reponse: "Severus Rogue", leurres: ["Lucius Malefoy", "Fenrir Greyback", "Narcissa Malefoy"], explication: "Ils s'enfuient avec les autres Mangemorts." },
+    { question: "De quoi Harry soupçonne-t-il Drago tout au long de l'année ?", reponse: "D'être devenu un Mangemort", leurres: ["D'avoir triché aux examens", "D'aimer Hermione", "D'avoir volé son balai"], explication: "Ses amis ne le croient pas, mais il a raison." },
+    { question: "Que décide Harry à la fin du film ?", reponse: "Ne pas revenir à Poudlard pour chercher les Horcruxes", leurres: ["Devenir professeur", "Quitter le monde des sorciers", "Rejoindre le Ministère"], explication: "Ron et Hermione refusent de le laisser partir seul." },
+    { question: "Dans quelle maison de Poudlard est Drago Malefoy ?", reponse: "Serpentard", leurres: ["Gryffondor", "Poufsouffle", "Serdaigle"], explication: "Comme toute sa famille." },
+    { question: "Pourquoi Dumbledore emmène-t-il Harry voir Horace Slughorn ?", reponse: "Pour le convaincre de revenir enseigner", leurres: ["Pour lui acheter une potion", "Pour l'arrêter", "Pour lui rendre un livre"], explication: "Slughorn ne résiste pas à l'idée de compter Harry parmi ses élèves." }
+  ],
+  moyen: [
+    { question: "Quel pont de Londres les Mangemorts détruisent-ils au début du film ?", reponse: "Le Millennium Bridge", leurres: ["Le Tower Bridge", "Le London Bridge", "Le Westminster Bridge"], explication: "Une attaque spectaculaire qui touche aussi les Moldus." },
+    { question: "Quel lien de parenté unit Bellatrix Lestrange et Narcissa Malefoy ?", reponse: "Elles sont sœurs", leurres: ["Elles sont cousines", "Elles sont mère et fille", "Aucun lien"], explication: "Bellatrix est donc la tante de Drago." },
+    { question: "Où Harry se cache-t-il dans le Poudlard Express pour espionner Drago ?", reponse: "Dans le filet à bagages, sous sa cape", leurres: ["Sous un siège", "Dans le couloir", "Sur le toit du train"], explication: "Drago devine sa présence." },
+    { question: "Qu'est-ce qui pousse Slughorn à revenir à Poudlard ?", reponse: "La possibilité d'avoir Harry comme élève", leurres: ["Un meilleur salaire", "Une menace de Voldemort", "Un ordre du Ministère"], explication: "Il aime s'entourer d'élèves célèbres ou prometteurs." },
+    { question: "Quelle blessure Dumbledore porte-t-il pendant tout le film ?", reponse: "Une main noircie", leurres: ["Un œil aveugle", "Une jambe boiteuse", "Une cicatrice au front"], explication: "Harry la remarque dès leur première rencontre de l'année." },
+    { question: "Où Harry récupère-t-il le livre du Prince de sang-mêlé ?", reponse: "Dans une armoire de la salle de potions", leurres: ["À la bibliothèque", "Chez Fleury et Bott", "Dans la Salle sur Demande"], explication: "Il n'a pas encore acheté de livre et prend un vieil exemplaire." },
+    { question: "Comment Harry et Dumbledore traversent-ils le lac de la grotte ?", reponse: "Dans une petite barque", leurres: ["À la nage", "Sur des balais", "En marchant sur l'eau"], explication: "Dumbledore fait remonter la barque à la surface." },
+    { question: "Comment Dumbledore repousse-t-il les Inferi dans la grotte ?", reponse: "Avec un tourbillon de feu", leurres: ["Avec un Patronus", "Avec de la glace", "Avec une lumière aveuglante"], explication: "Les Inferi craignent le feu." },
+    { question: "Que cache le jeune Tom Jedusor dans l'armoire de sa chambre à l'orphelinat ?", reponse: "Des objets volés aux autres enfants", leurres: ["Des livres de magie", "Un serpent", "Des lettres de sa mère"], explication: "Dumbledore l'oblige à les rendre." },
+    { question: "Qui ouvre l'armoire à disparaître pour faire entrer les Mangemorts ?", reponse: "Drago Malefoy", leurres: ["Severus Rogue", "Argus Rusard", "Barjow"], explication: "Il a passé l'année à la réparer." }
+  ],
+  difficile: [
+    { question: "Quel sort Harry tente-t-il de lancer sur Rogue pendant sa fuite ?", reponse: "Sectumsempra", leurres: ["Avada Kedavra", "Expelliarmus", "Stupéfix"], explication: "Rogue le bloque et révèle être l'inventeur de ce sort." },
+    { question: "Que fait Bellatrix à la cabane de Hagrid en fuyant Poudlard ?", reponse: "Elle y met le feu", leurres: ["Elle la fait exploser", "Elle la rétrécit", "Elle la fait disparaître"], explication: "Hagrid se précipite pour éteindre l'incendie." },
+    { question: "Que fait Dumbledore à l'armoire du jeune Tom pour lui prouver que la magie existe ?", reponse: "Il semble y mettre le feu", leurres: ["Il la fait léviter", "Il la change en oiseau", "Il la rétrécit"], explication: "Le feu disparaît sans laisser de trace." },
+    { question: "Quel talent le jeune Tom révèle-t-il à Dumbledore ?", reponse: "Il peut parler aux serpents", leurres: ["Il peut voler sans balai", "Il peut devenir invisible", "Il peut lire l'avenir"], explication: "Un don rare, que Harry partage." },
+    { question: "Comment Dumbledore et Harry se rendent-ils chez Slughorn ?", reponse: "En transplanant", leurres: ["En Magicobus", "Par la poudre de cheminette", "Avec un Portoloin"], explication: "Harry trouve l'expérience très désagréable." },
+    { question: "Que conseille le livre du Prince pour extraire le jus d'une fève ?", reponse: "L'écraser avec le plat de la lame", leurres: ["La faire bouillir", "La couper en dés", "La laisser tremper"], explication: "Hermione ne parvient pas à obtenir autant de jus en suivant le manuel." },
+    { question: "Que fait promettre Dumbledore à Harry avant de boire la potion de la grotte ?", reponse: "De le forcer à tout boire, quoi qu'il arrive", leurres: ["De partir sans lui", "De ne rien dire à personne", "De détruire le médaillon"], explication: "La potion le plonge dans une terrible souffrance." },
+    { question: "Dans quelle rue habite Rogue, chez qui se rendent Narcissa et Bellatrix ?", reponse: "L'impasse du Tisseur", leurres: ["L'allée des Embrumes", "Privet Drive", "Le square Grimmaurd"], explication: "Narcissa vient lui demander de protéger Drago." },
+    { question: "Quel élève Ron bat pour obtenir le poste de gardien ?", reponse: "Cormac McLaggen", leurres: ["Dean Thomas", "Seamus Finnigan", "Neville Londubat"], explication: "Hermione aide discrètement Ron à gagner." },
+    { question: "Qui accompagne Narcissa chez Rogue ?", reponse: "Bellatrix Lestrange", leurres: ["Lucius Malefoy", "Drago Malefoy", "Peter Pettigrow"], explication: "Bellatrix se méfie de Rogue et assiste au Serment Inviolable." }
+  ],
+  expert: [
+    { question: "Que collectionne Slughorn sur ses meubles ?", reponse: "Des photos de ses anciens élèves célèbres", leurres: ["Des fioles de poison", "Des cartes de Chocogrenouille", "Des œufs de dragon"], explication: "Il est fier de tous les talents qu'il a fait connaître." },
+    { question: "Quelles odeurs Hermione sent-elle dans l'Amortentia ?", reponse: "Herbe coupée, parchemin neuf et dentifrice à la menthe", leurres: ["Rose, chocolat et cannelle", "Pluie, bois brûlé et lavande", "Café, pain grillé et cuir"], explication: "Elle s'arrête avant de dire la dernière, gênée." },
+    { question: "Qui amène Drago à la fête de Noël de Slughorn ?", reponse: "Argus Rusard", leurres: ["Severus Rogue", "Pansy Parkinson", "Bellatrix Lestrange"], explication: "Rusard prétend l'avoir surpris à rôder dans un couloir." },
+    { question: "De quelle couleur est la potion Felix Felicis ?", reponse: "Dorée", leurres: ["Rose", "Verte", "Noire"], explication: "On la surnomme aussi la chance liquide." },
+    { question: "Dans quel état Harry trouve-t-il Drago dans les toilettes, juste avant leur duel ?", reponse: "En larmes", leurres: ["Endormi", "En train de rire", "Blessé"], explication: "Drago craque sous le poids de sa mission." },
+    { question: "Que propose Rogue à Drago dans un couloir après la fête de Slughorn ?", reponse: "Son aide pour sa mission", leurres: ["De l'exclure de l'école", "De le prendre comme assistant", "De lui donner du Felix Felicis"], explication: "Drago refuse fièrement." },
+    { question: "Comment la maison de Slughorn est-elle remise en ordre après sa mise en scène ?", reponse: "Dumbledore et lui la réparent d'un coup de baguette", leurres: ["Des elfes la rangent", "Harry la range à la main", "Elle reste en désordre"], explication: "Les meubles et objets reprennent leur place tout seuls." },
+    { question: "Avec qui Harry discute-t-il dans un café moldu au début du film ?", reponse: "Une serveuse", leurres: ["Le professeur Dumbledore", "La tante Pétunia", "Ron Weasley"], explication: "Il lui propose de se revoir, avant que Dumbledore n'arrive." },
+    { question: "Quel cadeau de Noël Lavande offre-t-elle à Ron ?", reponse: "Un collier portant les mots « Mon chéri »", leurres: ["Une écharpe tricotée", "Un balai neuf", "Une boîte de chocolats"], explication: "Ron ne sait pas trop comment réagir." },
+    { question: "Que casse Drago à Harry dans le Poudlard Express ?", reponse: "Le nez", leurres: ["Ses lunettes", "Sa baguette", "Son poignet"], explication: "Luna le soigne d'un sort après l'avoir retrouvé sous sa cape." }
+  ]
+});

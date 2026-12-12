@@ -10,7 +10,7 @@ QUIZ.ajouter(4, {
     { question: "Quelle est la troisième tâche du tournoi ?", reponse: "Un labyrinthe géant", leurres: ["Un duel de sorciers", "Une course de balais", "Un examen de potions"], explication: "La Coupe des Trois Sorciers attend au centre." },
     { question: "Quel grand événement Harry et ses amis voient-ils au début du film ?", reponse: "La Coupe du monde de Quidditch", leurres: ["Le mariage de Bill et Fleur", "Un concert des Bizarr' Sisters", "Le procès de Sirius"], explication: "La fête finit en catastrophe avec l'attaque des Mangemorts." },
     { question: "Qui revient à la vie dans le cimetière à la fin du film ?", reponse: "Voldemort", leurres: ["Sirius Black", "Cedric Diggory", "James Potter"], explication: "Il retrouve un corps grâce à une sombre potion." },
-    { question: "Quel champion est tué par Voldemort ?", reponse: "Cedric Diggory", leurres: ["Viktor Krum", "Fleur Delacour", "Harry Potter"], explication: "Harry ramène son corps à Poudlard." },
+    { question: "Quel champion est tué dans le cimetière ?", reponse: "Cedric Diggory", leurres: ["Viktor Krum", "Fleur Delacour", "Harry Potter"], explication: "Peter Pettigrow le tue sur ordre de Voldemort ; Harry ramène son corps à Poudlard." },
     { question: "Quelle fête est organisée pendant le tournoi ?", reponse: "Le bal de Noël", leurres: ["Le bal d'Halloween", "La fête de fin d'année", "Le carnaval de Pré-au-Lard"], explication: "Les champions ouvrent le bal en dansant." },
     { question: "Avec qui Hermione va-t-elle au bal ?", reponse: "Viktor Krum", leurres: ["Ron Weasley", "Harry Potter", "Neville Londubat"], explication: "Son entrée laisse Ron sans voix." },
     { question: "Quel professeur à l'œil magique enseigne la défense contre les forces du Mal ?", reponse: "Alastor Maugrey", leurres: ["Remus Lupin", "Gilderoy Lockhart", "Severus Rogue"], explication: "On le surnomme « Fol Œil »." },
@@ -78,5 +78,60 @@ QUIZ.ajouter(4, {
     { question: "Qu'est-ce qui sort de la baguette de Voldemort pendant le duel du cimetière ?", reponse: "Des échos de ses dernières victimes", leurres: ["Des serpents de feu", "Un nuage de Détraqueurs", "Le phénix de Dumbledore"], explication: "Cedric et les parents de Harry apparaissent." },
     { question: "Que demande Cedric à Harry par l'intermédiaire de son écho ?", reponse: "De ramener son corps à son père", leurres: ["De gagner le tournoi pour lui", "De prévenir Cho", "De venger sa mort"], explication: "Harry tient promesse en revenant avec lui." },
     { question: "Que se passe-t-il pour Fred et George quand ils franchissent la limite d'âge autour de la Coupe ?", reponse: "Ils se retrouvent avec une longue barbe blanche", leurres: ["Ils deviennent tout petits", "Leurs cheveux deviennent verts", "Ils sont changés en canaris"], explication: "Leur potion de vieillissement n'a pas trompé la Coupe." },
+  ]
+});
+
+/* Questions supplémentaires */
+QUIZ.ajouter(4, {
+  facile: [
+    { question: "Combien d'écoles de magie participent au tournoi ?", reponse: "Trois", leurres: ["Deux", "Quatre", "Huit"], explication: "Poudlard, Beauxbâtons et Durmstrang." },
+    { question: "Quel objet chaque champion doit-il récupérer lors de la première tâche ?", reponse: "Un œuf d'or", leurres: ["Une couronne", "Une clé ailée", "Une baguette"], explication: "Il contient l'indice de la tâche suivante." },
+    { question: "Comment Harry et Cedric atteignent-ils la Coupe à la fin du labyrinthe ?", reponse: "Ils la touchent ensemble", leurres: ["Cedric la prend seul", "Harry la prend seul", "Krum la leur apporte"], explication: "Ils décident de partager la victoire." },
+    { question: "Qui parle à Harry à travers les flammes de la cheminée ?", reponse: "Sirius Black", leurres: ["Dumbledore", "Voldemort", "Arthur Weasley"], explication: "Son parrain s'inquiète pour lui." },
+    { question: "Avec quelle famille Harry assiste-t-il à la Coupe du monde de Quidditch ?", reponse: "Les Weasley", leurres: ["Les Dursley", "Les Malefoy", "Les Granger"], explication: "Hermione est aussi du voyage." },
+    { question: "Quel âge minimum faut-il avoir pour déposer son nom dans la Coupe de feu ?", reponse: "17 ans", leurres: ["14 ans", "15 ans", "21 ans"], explication: "C'est l'âge de la majorité chez les sorciers." },
+    { question: "Pourquoi Hermione est-elle en larmes à la fin du bal ?", reponse: "Elle s'est disputée avec Ron", leurres: ["Krum est parti sans elle", "Sa robe est déchirée", "Elle a perdu sa baguette"], explication: "Ron lui reprochait d'être venue avec Krum." },
+    { question: "Comment s'appelle le sortilège de la mort ?", reponse: "Avada Kedavra", leurres: ["Expelliarmus", "Stupéfix", "Lumos"], explication: "Maugrey le montre en classe sur une araignée." },
+    { question: "Qui annonce les noms des champions sortis de la Coupe ?", reponse: "Dumbledore", leurres: ["Rogue", "Rita Skeeter", "Hagrid"], explication: "Il lit chaque morceau de parchemin craché par la Coupe." },
+    { question: "De quelle élève de Serdaigle Harry est-il amoureux ?", reponse: "Cho Chang", leurres: ["Luna Lovegood", "Padma Patil", "Hermione Granger"], explication: "Il essaie maladroitement de l'inviter au bal." }
+  ],
+
+  moyen: [
+    { question: "Quel secret Harry révèle-t-il à Cedric avant la première tâche ?", reponse: "La première tâche, ce sont des dragons", leurres: ["L'œuf contient une chanson", "Maugrey est un imposteur", "La Coupe est un Portoloin"], explication: "Harry veut que la compétition reste loyale." },
+    { question: "Que voit Harry dans son rêve au début du film ?", reponse: "Voldemort qui tue un vieux gardien moldu", leurres: ["La mort de ses parents", "Le labyrinthe", "Un dragon attaquant Poudlard"], explication: "Sa cicatrice le brûle à son réveil." },
+    { question: "Que fait le dragon de Harry pendant la première tâche ?", reponse: "Il brise sa chaîne et le poursuit autour du château", leurres: ["Il s'endort", "Il couve l'œuf sans bouger", "Il s'envole vers la forêt pour toujours"], explication: "Harry parvient à le semer et revient chercher l'œuf." },
+    { question: "Qui a mis le nom de Harry dans la Coupe de feu ?", reponse: "Barty Croupton Jr, déguisé en Maugrey", leurres: ["Drago Malefoy", "Igor Karkaroff", "Fred et George"], explication: "Il voulait que Harry gagne et touche la Coupe-Portoloin." },
+    { question: "Pourquoi Voldemort a-t-il besoin du sang de Harry ?", reponse: "Pour pouvoir le toucher malgré la protection de sa mère", leurres: ["Pour devenir invisible", "Pour parler Fourchelang", "Pour ouvrir la Chambre des secrets"], explication: "Il touche ensuite le front de Harry sans se brûler." },
+    { question: "Pourquoi Fleur ne termine-t-elle pas la deuxième tâche ?", reponse: "Elle est attaquée par des Strangulots", leurres: ["Elle a oublié la Branchiflore", "Elle se perd dans le labyrinthe", "Elle abandonne par peur de l'eau"], explication: "Harry sauve sa petite sœur à sa place." },
+    { question: "Qui se réconcilie avec Harry juste après la première tâche ?", reponse: "Ron", leurres: ["Drago", "Cedric", "Rogue"], explication: "Il a compris le danger que courait son ami." },
+    { question: "Comment Dumbledore réagit-il quand le nom de Harry sort de la Coupe ?", reponse: "Il lui demande vivement s'il a mis son nom", leurres: ["Il le félicite", "Il le renvoie de l'école", "Il annule le tournoi"], explication: "Harry jure qu'il n'y est pour rien." },
+    { question: "Pourquoi Karkaroff s'inquiète-t-il pendant l'année ?", reponse: "La Marque des Ténèbres devient plus nette sur son bras", leurres: ["Krum risque de perdre", "Son navire prend l'eau", "Rogue le menace de renvoi"], explication: "Il la montre à Rogue, qui lui demande de se calmer." },
+    { question: "Quel champion revient le premier à la surface lors de la deuxième tâche ?", reponse: "Cedric Diggory", leurres: ["Viktor Krum", "Harry Potter", "Fleur Delacour"], explication: "Il ramène Cho Chang." }
+  ],
+
+  difficile: [
+    { question: "Combien de dragons Hagrid montre-t-il à Harry avant la première tâche ?", reponse: "Quatre", leurres: ["Deux", "Trois", "Six"], explication: "Un pour chaque champion." },
+    { question: "À quelle maison appartient Cedric Diggory ?", reponse: "Poufsouffle", leurres: ["Gryffondor", "Serdaigle", "Serpentard"], explication: "Sa sélection rend toute sa maison fière." },
+    { question: "Comment Harry s'échappe-t-il du cimetière ?", reponse: "En attrapant la Coupe, qui le ramène à Poudlard", leurres: ["En transplanant", "Sur un balai", "Grâce à Fumseck"], explication: "Il emporte aussi le corps de Cedric." },
+    { question: "Quel Mangemort Voldemort démasque-t-il dans le cimetière ?", reponse: "Lucius Malefoy", leurres: ["Igor Karkaroff", "Severus Rogue", "Barty Croupton Jr"], explication: "Il lui reproche de ne pas l'avoir cherché." },
+    { question: "Comment Voldemort appelle-t-il ses Mangemorts au cimetière ?", reponse: "En touchant la Marque sur le bras de Pettigrow", leurres: ["En envoyant des hiboux", "En lançant un Patronus", "En criant leurs noms"], explication: "Ils apparaissent un à un autour des tombes." },
+    { question: "Où le faux Maugrey emmène-t-il Harry après son retour du cimetière ?", reponse: "Dans son bureau", leurres: ["À l'infirmerie", "Dans la Grande Salle", "Dans la Forêt interdite"], explication: "Dumbledore, Rogue et McGonagall arrivent à temps." },
+    { question: "Quel champion la Coupe de feu désigne-t-elle en premier ?", reponse: "Viktor Krum", leurres: ["Fleur Delacour", "Cedric Diggory", "Harry Potter"], explication: "Suivent Fleur, Cedric… puis, à la surprise générale, Harry." },
+    { question: "Que fait l'œuf d'or quand on l'ouvre hors de l'eau ?", reponse: "Il pousse un cri strident", leurres: ["Il reste muet", "Il prend feu", "Il projette une carte"], explication: "Toute la salle commune se bouche les oreilles." },
+    { question: "Avec qui Hagrid danse-t-il au bal de Noël ?", reponse: "Madame Maxime", leurres: ["Le professeur McGonagall", "Madame Pomfresh", "Le professeur Trelawney"], explication: "Il a le béguin pour la directrice de Beauxbâtons." },
+    { question: "Combien de champions participent finalement au tournoi ?", reponse: "Quatre", leurres: ["Trois", "Cinq", "Six"], explication: "La Coupe a désigné un champion de trop : Harry." }
+  ],
+
+  expert: [
+    { question: "Quel Mangemort Karkaroff dénonce-t-il lors du procès vu dans la Pensine, avant de parler de Rogue ?", reponse: "Augustus Rookwood", leurres: ["Walden Macnair", "Antonin Dolohov", "Fenrir Greyback"], explication: "Il espérait obtenir sa libération en livrant des noms." },
+    { question: "Avec qui Neville danse-t-il au bal de Noël ?", reponse: "Ginny Weasley", leurres: ["Hermione Granger", "Luna Lovegood", "Lavande Brown"], explication: "Il s'était longuement entraîné seul dans le dortoir." },
+    { question: "Qu'a de spécial la tente des Weasley à la Coupe du monde ?", reponse: "Elle est bien plus grande à l'intérieur", leurres: ["Elle flotte au-dessus du sol", "Elle change de couleur", "Elle est invisible aux Moldus seulement"], explication: "Harry découvre une vraie maison sous la toile." },
+    { question: "Où Rita Skeeter entraîne-t-elle Harry pour l'interviewer ?", reponse: "Dans un placard à balais", leurres: ["Aux Trois Balais", "Dans la Grande Salle", "Dans le bureau de Dumbledore"], explication: "Elle s'y sent « comme chez elle », et sa plume invente le reste." },
+    { question: "Quel livre Maugrey prête-t-il à Neville ?", reponse: "Un livre sur les plantes aquatiques magiques", leurres: ["Un livre sur les sortilèges impardonnables", "Un manuel de Quidditch", "Un recueil de potions"], explication: "Neville y trouve l'idée de la Branchiflore." },
+    { question: "Où se cachent Voldemort et Pettigrow au début du film ?", reponse: "Dans un vieux manoir abandonné", leurres: ["Au manoir Malefoy", "Dans la Cabane hurlante", "À Azkaban"], explication: "Un vieux gardien moldu les y surprend." },
+    { question: "Pourquoi l'imposteur garde-t-il le vrai Maugrey en vie ?", reponse: "Pour prélever ses cheveux pour le Polynectar", leurres: ["Pour l'échanger contre de l'or", "Pour lui soutirer des secrets", "Parce que Dumbledore l'exige"], explication: "Sans lui, il ne pourrait pas garder son apparence." },
+    { question: "De quelle potion Rogue menace-t-il Harry ?", reponse: "Le Veritaserum", leurres: ["Le Polynectar", "La Goutte du Mort vivant", "Le Felix Felicis"], explication: "Quelques gouttes suffiraient à le faire parler." },
+    { question: "Quel spectacle accompagne l'entrée des élèves de Durmstrang dans la Grande Salle ?", reponse: "Des bâtons frappés au sol et des jets de feu", leurres: ["Des papillons bleus et des chants", "Une pluie d'étoiles filantes", "Un défilé de dragons miniatures"], explication: "Une arrivée destinée à impressionner." },
+    { question: "De quelle couleur est l'uniforme des élèves de Beauxbâtons ?", reponse: "Bleu clair", leurres: ["Rouge sang", "Vert sombre", "Noir"], explication: "Une tenue de soie élégante, peu adaptée au froid écossais." }
   ]
 });

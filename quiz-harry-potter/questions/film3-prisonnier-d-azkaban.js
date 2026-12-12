@@ -80,3 +80,58 @@ QUIZ.ajouter(3, {
     { question: "Sur quelle image se termine le film ?", reponse: "Harry en plein vol sur son Éclair de feu, image figée", leurres: ["Sirius s'envolant sur Buck sous la lune", "Le Poudlard Express quittant la gare", "La carte du Maraudeur qui s'efface"], explication: "Tous ses amis le regardent essayer son nouveau balai." },
   ]
 });
+
+/* Questions supplémentaires */
+QUIZ.ajouter(3, {
+  facile: [
+    { question: "Quelle boisson chaude les élèves boivent-ils à Pré-au-Lard ?", reponse: "La Bièraubeurre", leurres: ["Le jus de citrouille", "Le thé de mandragore", "L'hydromel"], explication: "On la sert notamment aux Trois Balais." },
+    { question: "De qui Sirius Black était-il le meilleur ami ?", reponse: "James Potter", leurres: ["Remus Lupin uniquement", "Severus Rogue", "Albus Dumbledore"], explication: "C'est pourquoi il est le parrain de Harry." },
+    { question: "Qui Harry et Hermione sauvent-ils grâce au Retourneur de temps ?", reponse: "Buck et Sirius", leurres: ["Ron et Croûtard", "Lupin et Hagrid", "Dumbledore et Fudge"], explication: "Deux vies innocentes sauvées en une nuit." },
+    { question: "Qui Sirius Black veut-il vraiment tuer ?", reponse: "Peter Pettigrow", leurres: ["Harry Potter", "Dumbledore", "Rogue"], explication: "Il veut venger la mort de James et Lily." },
+    { question: "Pourquoi Harry tombe-t-il de son balai pendant le match sous l'orage ?", reponse: "Des Détraqueurs l'approchent", leurres: ["Un Cognard le frappe", "Drago le fait tomber", "Son balai casse"], explication: "Il s'évanouit et chute de très haut." },
+    { question: "Que ressent-on à l'approche d'un Détraqueur ?", reponse: "Un froid glacial et un grand désespoir", leurres: ["Une envie de rire", "Une forte chaleur", "Une soudaine fatigue joyeuse"], explication: "Ils aspirent toute joie autour d'eux." },
+    { question: "Quelle créature est mi-aigle, mi-cheval ?", reponse: "L'hippogriffe", leurres: ["Le centaure", "Le Sombral", "Le griffon"], explication: "Buck en est un magnifique exemple." },
+    { question: "Comment s'appelle la prison des sorciers ?", reponse: "Azkaban", leurres: ["Nurmengard", "Gringotts", "Sainte-Mangouste"], explication: "Sirius Black vient de s'en évader au début du film." },
+    { question: "Quel animal est Croûtard ?", reponse: "Un rat", leurres: ["Un crapaud", "Un hamster", "Un furet"], explication: "Le vieux rat de Ron… qui cache un secret." },
+    { question: "Qui annonce aux élèves que des Détraqueurs garderont l'école ?", reponse: "Dumbledore", leurres: ["Rogue", "Fudge", "McGonagall"], explication: "Il met les élèves en garde au banquet de rentrée." }
+  ],
+
+  moyen: [
+    { question: "Que voit Harry juste avant l'arrivée du Magicobus ?", reponse: "Un grand chien noir", leurres: ["Un Détraqueur", "Un hibou blanc", "Un loup-garou"], explication: "Il ignore encore qu'il s'agit de Sirius." },
+    { question: "De quoi Ron accuse-t-il Pattenrond ?", reponse: "D'avoir mangé Croûtard", leurres: ["D'avoir volé sa baguette", "D'avoir déchiré ses devoirs", "D'avoir griffé Neville"], explication: "Ron et Hermione se disputent à ce sujet." },
+    { question: "Qui lacère le portrait de la Grosse Dame ?", reponse: "Sirius Black", leurres: ["Peeves", "Drago Malefoy", "Pattenrond"], explication: "Elle refusait de le laisser entrer." },
+    { question: "Où dorment les élèves la nuit où Sirius s'introduit dans le château ?", reponse: "Dans la Grande Salle", leurres: ["Dans leurs dortoirs", "Dans la cabane de Hagrid", "Dans les cachots"], explication: "Le château est fouillé de fond en comble." },
+    { question: "Qui découvre la première que Lupin est un loup-garou ?", reponse: "Hermione", leurres: ["Ron", "Neville", "Drago"], explication: "Elle l'avait deviné grâce au devoir donné par Rogue." },
+    { question: "Qui refuse à Harry d'aller à Pré-au-Lard sans autorisation signée ?", reponse: "Le professeur McGonagall", leurres: ["Rogue", "Dumbledore", "Rusard"], explication: "Elle applique le règlement à la lettre." },
+    { question: "Où Harry rencontre-t-il le professeur Lupin pour la première fois ?", reponse: "Dans le Poudlard Express, endormi", leurres: ["Au Chaudron Baveur", "Dans la Grande Salle", "Chez Hagrid"], explication: "Il se réveille quand un Détraqueur entre dans le compartiment." },
+    { question: "Qu'est-ce qu'un épouvantard ?", reponse: "Une créature qui prend la forme de notre pire peur", leurres: ["Un fantôme farceur", "Un loup qui hurle la nuit", "Un esprit qui imite les voix"], explication: "Le rire est la meilleure arme contre lui." },
+    { question: "Où l'épouvantard du cours de Lupin est-il caché ?", reponse: "Dans une armoire", leurres: ["Dans un coffre", "Sous le bureau", "Dans la cheminée"], explication: "Les élèves l'affrontent un par un." },
+    { question: "De quoi tout le monde accuse-t-il Sirius à tort ?", reponse: "D'avoir trahi les parents de Harry", leurres: ["D'avoir tué Dumbledore", "D'avoir volé Gringotts", "D'avoir ouvert la Chambre des secrets"], explication: "Le vrai traître est Peter Pettigrow." }
+  ],
+
+  difficile: [
+    { question: "Quel sortilège Harry lance-t-il sur Rogue dans la Cabane hurlante ?", reponse: "Expelliarmus", leurres: ["Stupéfix", "Petrificus Totalus", "Riddikulus"], explication: "Rogue est projeté contre le mur." },
+    { question: "Sur quoi faut-il se concentrer pour lancer un Patronus ?", reponse: "Un souvenir très heureux", leurres: ["Sa plus grande peur", "Le nom de son ennemi", "Une formule écrite"], explication: "Lupin l'explique à Harry pendant leurs leçons." },
+    { question: "Quelle confiserie de Pré-au-Lard Harry visite-t-il ?", reponse: "Honeydukes", leurres: ["Zonko", "Gaichiffon", "Scribenpenne"], explication: "On y trouve des bonbons de toutes sortes." },
+    { question: "Comment s'appelle la patronne des Trois Balais ?", reponse: "Madame Rosmerta", leurres: ["Madame Pieddodu", "Madame Maxime", "Madame Pince"], explication: "Elle sert le ministre Fudge pendant la conversation surprise par Harry." },
+    { question: "Combien d'années Sirius a-t-il passées à Azkaban ?", reponse: "Douze", leurres: ["Cinq", "Vingt", "Trente"], explication: "Il y était enfermé depuis la mort des parents de Harry." },
+    { question: "Qui récupère la carte du Maraudeur quand Rogue surprend Harry ?", reponse: "Le professeur Lupin", leurres: ["Le professeur Dumbledore", "Ron", "Rusard"], explication: "Il la confisque avant de la rendre plus tard." },
+    { question: "Que révèle Lupin au sujet de la carte du Maraudeur ?", reponse: "Il fait partie de ses auteurs", leurres: ["Il l'a volée à Rusard", "Elle appartient à Dumbledore", "C'est une contrefaçon"], explication: "Il en connaît tous les secrets." },
+    { question: "Que se passe-t-il quand Trelawney entre en transe devant Harry ?", reponse: "Elle prédit que le serviteur du Seigneur des Ténèbres le rejoindra", leurres: ["Elle annonce la mort de Dumbledore", "Elle voit un dragon", "Elle prédit la victoire de Gryffondor"], explication: "Elle ne s'en souvient plus un instant après." },
+    { question: "Comment entrer sous le Saule cogneur sans être frappé ?", reponse: "En appuyant sur un nœud du tronc", leurres: ["En lui chantant une chanson", "En lançant Stupéfix", "En passant de nuit"], explication: "L'arbre s'immobilise alors aussitôt." },
+    { question: "Quelle forme prend l'épouvantard face à Harry ?", reponse: "Un Détraqueur", leurres: ["Voldemort", "Une araignée", "Rogue"], explication: "Lupin s'interpose avant que la chose n'aille trop loin." }
+  ],
+
+  expert: [
+    { question: "Quelle statue cache le passage secret vers Pré-au-Lard emprunté par Harry ?", reponse: "La sorcière borgne", leurres: ["Le chevalier sans tête", "La gargouille du bureau", "Le troll en armure"], explication: "Le passage est indiqué par la carte du Maraudeur." },
+    { question: "Quelle formule Harry prononce-t-il pour ouvrir ce passage ?", reponse: "Dissendium", leurres: ["Alohomora", "Aperio", "Revelio"], explication: "La bosse de la statue s'ouvre alors." },
+    { question: "Qu'arrive-t-il au verre de la tante Marge quand Harry s'énerve ?", reponse: "Il éclate dans sa main", leurres: ["Il se remplit d'eau", "Il s'envole", "Il se transforme en chien"], explication: "Un premier signe de la colère de Harry." },
+    { question: "Que prédit Trelawney à Neville au début de son cours ?", reponse: "Qu'il va casser une tasse", leurres: ["Qu'il va perdre sa grand-mère", "Qu'il deviendra Auror", "Qu'il va tomber de son balai"], explication: "La tasse se brise effectivement peu après." },
+    { question: "Combien de rouleaux de parchemin Rogue exige-t-il pour le devoir sur les loups-garous ?", reponse: "Deux", leurres: ["Un", "Cinq", "Dix"], explication: "Il remplace Lupin ce jour-là." },
+    { question: "Comment Hermione détourne-t-elle le loup-garou de Harry, dans le passé ?", reponse: "En imitant un hurlement de loup", leurres: ["En lui jetant une pierre", "En lançant un Patronus", "En agitant la cape d'invisibilité"], explication: "Le loup-garou se lance à leur poursuite… puis tombe sur Buck." },
+    { question: "Quel élève affronte l'épouvantard en premier pendant le cours de Lupin ?", reponse: "Neville", leurres: ["Ron", "Harry", "Parvati"], explication: "Il s'en sort avec un éclat de rire général." },
+    { question: "Qu'essaie de faire la Grosse Dame en chantant au début de l'année ?", reponse: "Briser un verre avec sa voix", leurres: ["Réveiller les élèves", "Imiter un phénix", "Faire fuir Peeves"], explication: "Le verre résiste… pour l'instant." },
+    { question: "Par où Sirius, sous forme de chien, entraîne-t-il Ron ?", reponse: "Par le passage sous le Saule cogneur", leurres: ["Par la sorcière borgne", "Par la Forêt interdite", "Par les cuisines"], explication: "Il emmène Ron jusqu'à la Cabane hurlante." },
+    { question: "Comment les auteurs de la carte du Maraudeur se présentent-ils ?", reponse: "Comme des fournisseurs pour sorciers malfaiteurs", leurres: ["Comme des préfets de Poudlard", "Comme des Aurors", "Comme les gardiens du château"], explication: "Messieurs Lunard, Queudver, Patmol et Cornedrue." }
+  ]
+});
