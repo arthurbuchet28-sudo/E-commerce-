@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Le Grand Quiz des Sorciers</title>
+  <meta name="claude:search" content="Quiz en français sur les huit films Harry Potter, de L'École des sorciers aux Reliques de la Mort. On choisit ses films, la difficulté (facile à expert, avec minuteur) et le nombre de questions, puis on répond à des QCM avec score, corrections et meilleurs scores. Ambiance école de magie : ciel étoilé, parchemin et typographie élégante.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -144,6 +145,14 @@
     </section>
 
   </main>
+
+  <dialog id="confirmation" class="parchemin confirmation" aria-labelledby="confirmation-texte">
+    <p id="confirmation-texte"></p>
+    <div class="confirmation__boutons">
+      <button type="button" class="bouton bouton--secondaire" id="confirmation-non">Annuler</button>
+      <button type="button" class="bouton bouton--principal" id="confirmation-oui">Confirmer</button>
+    </div>
+  </dialog>
 
   <footer class="pied">Quiz de fans, non officiel. Visuels originaux réalisés en CSS.</footer>
 

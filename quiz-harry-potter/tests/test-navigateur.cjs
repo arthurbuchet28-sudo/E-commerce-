@@ -143,7 +143,7 @@ async function jouerPartie(page, cfg) {
   const erreursConsole = [];
   page.on("pageerror", (e) => erreursConsole.push(e.message));
   page.on("console", (m) => { if (m.type() === "error") erreursConsole.push(m.text()); });
-  page.on("dialog", (d) => d.accept());
+  page.on("dialog", (d) => { erreursConsole.push("boîte native inattendue : " + d.message()); d.dismiss(); });
 
   await page.goto(URL);
   await page.evaluate(() => localStorage.clear());
@@ -176,8 +176,13 @@ async function jouerPartie(page, cfg) {
   await page.keyboard.press("1");
   verifier(await page.isVisible("#explication"), "la touche 1 répond");
 
-  // --- Quitter en cours de partie ---
+  // --- Quitter en cours de partie : Annuler garde la partie, Quitter revient à l'accueil ---
   await page.click("#btn-quitter");
+  verifier(await page.isVisible("#confirmation"), "boîte de confirmation affichée");
+  await page.click("#confirmation-non");
+  verifier(await page.isVisible("#ecran-quiz") && !(await page.isVisible("#confirmation")), "Annuler garde la partie");
+  await page.click("#btn-quitter");
+  await page.click("#confirmation-oui");
   verifier(await page.isVisible("#ecran-accueil"), "bouton Quitter");
 
   // --- Rejouer garde les réglages ---
@@ -188,6 +193,7 @@ async function jouerPartie(page, cfg) {
   const filmsRejoues = await page.evaluate(() => window.__quiz.partie().questions.map((q) => q.film));
   verifier(filmsRejoues.length === 10 && filmsRejoues.every((f) => f === 2 || f === 7), "Rejouer conserve les réglages");
   await page.click("#btn-quitter");
+  await page.click("#confirmation-oui");
 
   // --- Tableau d'honneur sur l'accueil ---
   const records = await page.$$eval("#liste-records li", (els) => els.map((e) => e.textContent));
@@ -208,6 +214,7 @@ async function jouerPartie(page, cfg) {
   await page.locator("#reponses .reponse").first().click();
   await page.screenshot({ path: path.join(dossier, "reponse-pc.png") });
   await page.click("#btn-quitter");
+  await page.click("#confirmation-oui");
 
   const mobile = await navigateur.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
   mobile.on("pageerror", (e) => erreursConsole.push(e.message));

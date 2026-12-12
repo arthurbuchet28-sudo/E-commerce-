@@ -514,6 +514,13 @@ h1 {
 
 .pied { position: relative; z-index: 1; text-align: center; font-size: .8rem; color: #8f86a8; padding: 0 16px 24px; }
 
+/* ---------- Boîte de confirmation ---------- */
+.confirmation { max-width: min(420px, calc(100vw - 32px)); margin: auto; text-align: center; }
+.confirmation::backdrop { background: rgba(5, 4, 15, .7); }
+.confirmation p { font-family: var(--police-titre); font-size: 1.1rem; margin: 6px 0 20px; }
+.confirmation__boutons { display: flex; gap: 10px; }
+.confirmation__boutons .bouton { flex: 1; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 720px) {
   .grille-niveaux { grid-template-columns: 1fr 1fr; }

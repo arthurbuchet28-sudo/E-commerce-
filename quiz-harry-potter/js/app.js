@@ -60,6 +60,26 @@
   var partie = null; // { questions, index, score, erreurs, indicesRestants, ... }
   var minuteur = { id: null, fin: 0, duree: 0 };
 
+  // ---------- Boîte de confirmation (remplace window.confirm, bloqué dans certains cadres) ----------
+  var actionConfirmee = null;
+  function demanderConfirmation(message, libelle, siOui) {
+    var boite = $("confirmation");
+    $("confirmation-texte").textContent = message;
+    $("confirmation-oui").textContent = libelle;
+    actionConfirmee = siOui;
+    if (typeof boite.showModal === "function") boite.showModal();
+    else boite.setAttribute("open", "");
+    $("confirmation-non").focus();
+  }
+  function fermerConfirmation(valider) {
+    var boite = $("confirmation");
+    var action = actionConfirmee;
+    actionConfirmee = null;
+    if (typeof boite.close === "function" && boite.open) boite.close();
+    else boite.removeAttribute("open");
+    if (valider && action) action();
+  }
+
   // ---------- Écrans ----------
   function afficherEcran(id) {
     ["ecran-accueil", "ecran-quiz", "ecran-fin"].forEach(function (e) {
@@ -132,10 +152,10 @@
 
     $("btn-commencer").addEventListener("click", demarrerPartie);
     $("btn-effacer-records").addEventListener("click", function () {
-      if (window.confirm("Effacer tous les meilleurs scores ?")) {
+      demanderConfirmation("Effacer tous les meilleurs scores ?", "Effacer", function () {
         ecrireStockage(CLE_RECORDS, {});
         afficherRecords();
-      }
+      });
     });
   }
 
@@ -525,15 +545,20 @@
     $("btn-indice").addEventListener("click", utiliserIndice);
     $("btn-suivant").addEventListener("click", questionSuivante);
     $("btn-quitter").addEventListener("click", function () {
-      if (!partie || window.confirm("Quitter la partie en cours ? Votre progression sera perdue.")) quitter();
+      if (!partie) quitter();
+      else demanderConfirmation("Quitter la partie en cours ? Votre progression sera perdue.", "Quitter", quitter);
     });
     $("btn-rejouer").addEventListener("click", demarrerPartie);
+    $("confirmation-oui").addEventListener("click", function () { fermerConfirmation(true); });
+    $("confirmation-non").addEventListener("click", function () { fermerConfirmation(false); });
+    $("confirmation").addEventListener("cancel", function () { actionConfirmee = null; });
     $("btn-menu").addEventListener("click", quitter);
 
     // Raccourcis clavier : 1 à 4 / A à D pour répondre, Entrée pour continuer
     document.addEventListener("keydown", function (ev) {
       if (!partie || !$("ecran-quiz").classList.contains("ecran--actif")) return;
       if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+      if ($("confirmation").open) return;
       var touche = ev.key.toLowerCase();
       var index = "1234".indexOf(touche);
       if (index === -1) index = "abcd".indexOf(touche);
